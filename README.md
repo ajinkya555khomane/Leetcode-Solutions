@@ -11,6 +11,7 @@ My LeetCode solutions in Java
 | [0015-3sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0414-third-maximum-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 ## Hash Table
 |  |
@@ -72,6 +73,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0007-reverse-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 ## String
 |  |
 | ------- |
