@@ -13,6 +13,7 @@ My LeetCode solutions in Java
 | [0035-search-insert-position](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0414-third-maximum-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
+| [0724-find-pivot-index](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -126,4 +127,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
