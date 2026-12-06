@@ -78,6 +78,7 @@ My LeetCode solutions in Java
 | [0007-reverse-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0171-excel-sheet-column-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 ## String
 |  |
 | ------- |
@@ -89,6 +90,7 @@ My LeetCode solutions in Java
 | [0020-valid-parentheses](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
+| [0171-excel-sheet-column-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0344-reverse-string) |
 ## Stack
 |  |
