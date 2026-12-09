@@ -80,6 +80,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0007-reverse-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 ## String
@@ -146,4 +147,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
