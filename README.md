@@ -14,6 +14,7 @@ My LeetCode solutions in Java
 | [0035-search-insert-position](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0414-third-maximum-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0724-find-pivot-index](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 ## Hash Table
@@ -60,6 +61,7 @@ My LeetCode solutions in Java
 | [0142-linked-list-cycle-ii](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -83,6 +85,7 @@ My LeetCode solutions in Java
 | [0029-divide-two-integers](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0189-rotate-array) |
 ## String
 |  |
 | ------- |
