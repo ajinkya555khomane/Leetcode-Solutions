@@ -21,6 +21,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0142-linked-list-cycle-ii) |
@@ -81,6 +82,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
@@ -92,6 +94,7 @@ My LeetCode solutions in Java
 | [0005-longest-palindromic-substring](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0008-string-to-integer-atoi) |
+| [0012-integer-to-roman](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
