@@ -15,6 +15,7 @@ My LeetCode solutions in Java
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0414-third-maximum-number](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0724-find-pivot-index](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 ## Hash Table
@@ -137,6 +138,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0035-search-insert-position](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -148,6 +150,7 @@ My LeetCode solutions in Java
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 ## Greedy
 |  |
@@ -157,4 +160,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0029-divide-two-integers) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
