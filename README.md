@@ -13,6 +13,7 @@ My LeetCode solutions in Java
 | [0016-3sum-closest](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0119-pascals-triangle-ii](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
@@ -145,6 +146,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0119-pascals-triangle-ii](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 ## Manacher
 |  |
 | ------- |
