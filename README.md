@@ -12,6 +12,7 @@ My LeetCode solutions in Java
 | [0015-3sum](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0054-spiral-matrix](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0119-pascals-triangle-ii](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -173,4 +174,12 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0561-array-partition) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/ajinkya555khomane/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
